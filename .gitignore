@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Archivo generado al ejecutar (opcional: quítalo si quieres subirlo)
+# Informe_Sr_Juan.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
